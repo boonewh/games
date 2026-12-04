@@ -457,24 +457,24 @@ export default function WrathPage() {
 
           {/* Session Header */}
           <div className="mb-14">
-            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXI — The Midnight Fane</p>
-            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">The Face I Wear</h2>
+            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXII — The Sword Given Back</p>
+            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">No Longer Mine</h2>
             <div className="flex items-center justify-center gap-4 mb-8">
               <div className="h-px w-24 bg-gradient-to-r from-transparent to-wotr-gold/40"></div>
               <div className="w-1.5 h-1.5 bg-wotr-gold rotate-45 flex-shrink-0"></div>
               <div className="h-px w-24 bg-gradient-to-l from-transparent to-wotr-gold/40"></div>
             </div>
             <p className="text-zinc-400 font-spectral italic leading-relaxed max-w-2xl mx-auto text-base">
-              The impostor never left Drezen. A scrying found it walking the lower town in a borrowed
-              face — one of the knights&apos; own — with the wizard and the demon beside it, on their way to a
-              bounty. It is in a cell now, and it says it is a mercenary, and that it is good at what it
-              does. Then the Queen came north with two plates of copper and an errand: close the rift
-              that carries the enemy&apos;s crystals into this world, with the four of them as the power
-              behind the ritual, and someone standing on the Abyss side of it when it shuts. Two hundred
-              and forty miles west, past a hill that is not where it appears to be, they walked in through
-              the front doors of{" "}
-              <span className="text-zinc-300">the Midnight Fane</span>{" "}
-              and were told they were expected.
+              The woman in Iomedae&apos;s armor knew them, or near enough: the five a dead man had
+              complained about. She offered them Baphomet, called the goddess&apos;s visit a dream, and
+              boasted of dozens of heroes made to match them. Then she was half a serpent, and the fight
+              began. Partway through it the demon who once ran the fall of Kenabres from a desk walked into
+              the room herself, and this close to the rift no demon that fell went home to wait out its
+              hundred years. They died. Behind the laboratory, standing in a rune-carved cupboard like a
+              coat, was the real{" "}
+              <span className="text-zinc-300">Yaniel</span>{" "}
+              — dried to a husk, still bleeding. She woke. And the sword she carried in the Fourth Crusade
+              took its old shape in her hands, and she gave it away.
             </p>
           </div>
 
@@ -500,26 +500,26 @@ export default function WrathPage() {
               {
                 name: "Caleth",
                 classes: "Paladin / Wizard",
-                role: "The One Who Read the Plates",
-                contribution: "He spent an hour over a basin until his face went gray, and when the water showed him the impostor he folded the four of them across the town without asking. He asked the questions in the cell, and when the thing smiled about how it had beaten every test, he spat on the floor and walked out. Then the Queen laid two copper plates in front of him, written in half a dozen tongues that change from line to line, and he knew every one of them. The scholars of the south had managed three.",
+                role: "The One It Answered",
+                contribution: "He lied to the woman with a hero’s face in a dead man’s name, and when she called the goddess’s visit a dream he kept his own face perfectly still. In the fight he named Minagho before anyone else, turned the enemy’s cold to fire, and let a diving incubus fly onto his glaive. When the demon who guided them asked that the alchemist be spared, he said no, gently, and looked at her while he said it. Then a woman who had been a husk in a cupboard an hour before held Radiance, watched it remember her, and handed it back to him: it is yours.",
               },
               {
                 name: "Nageru",
                 classes: "Monk / Paladin",
-                role: "The One Who Fought Himself",
-                contribution: "He looked into the water and saw his own face walking down a street. Then he was standing in front of it: one blow missed, two held back at the last instant, and he carried himself up through the gate on his shoulder while the town stopped to stare. His order to the guards was never to speak to it, whatever face it wore. Before the Queen he vouched for the demon in a single sentence and stopped there — and of bargaining with a demon lord he said only that a promise will hold if it serves her.",
+                role: "The One Who Held the Door",
+                contribution: "Five blows dropped the hill giant. Then he stood in the laboratory doorway with the demon at his shoulder and let the incubi break on him, shifting so the swords found him and not her. He tore one off Caleth’s glaive and threw it down, found his step would not come anywhere near the rift, and leapt onto a floating mass of tumors instead. When the others began to argue over the rescued paladin, he picked her up and was gone — and back from the Queen’s camp before they had finished.",
               },
               {
                 name: "Thane",
                 classes: "Inquisitor / Rogue",
-                role: "The One Who Asked How They Get Back",
-                contribution: "He sat down with Caleth and the wizard over the dead master’s coded journal, three readers of Abyssal against one cipher, and between them they broke it. He traded a pile of Sanctum loot for a hole you can fold up and keep in your belt, and was very pleased with himself until he was told what happens if you put it in the wrong bag. When the Queen’s advisor explained that someone must hold a plate on the far side of a rift that closes behind them, he asked the only question in the room: and how does that someone get back? Then he pushed open the Fane’s front doors as if he belonged there.",
+                role: "The One Who Knew Her Face",
+                contribution: "He cast the Welcomer’s blessing, vanished, and opened the throat of the thing wearing a hero’s face. Then, bleeding, at the second try, he got behind Minagho and put a knife in her back — and so near the rift she did not go home to wait out a century; she died on the floor. He complained bitterly about the portable hole he found in a chest, having just paid good money for one. And it was Thane who opened a cupboard, saw a husk standing in it like a coat, and knew her by the bones of her face.",
               },
               {
                 name: "Korroc",
                 classes: "Paladin / Oracle",
-                role: "The One Who Struck Exactly Hard Enough",
-                contribution: "He took his axe back off the commander’s wall and swore he would not leave it hanging again. Then he stood over the thing that had walked past his paladin’s sight for two months and hit it three times — each blow measured, each stopping short of what that hammer can do — and afterward stood a long moment looking at nothing. He argued it into the cell that blocks all magic. And on the cold hillside outside the Fane, when the axe would not stop talking about the demon thirty feet away, he dropped it into Thane’s portable hole for some peace.",
+                role: "The One Who Woke Her",
+                contribution: "He reached for his axe and found it folded away in his cousin’s belt. He looked at the woman in Iomedae’s armor and said she was no demon, and he was right: she was something else. He took acid in the face, frost in the beard and half of everyone’s wounds through the bond, pinned the serpent-woman where she stood, and put the alchemist down with the flat of his hammer. And over a body that bled but did not live, he prayed a curse off her like a fist opening, and Yaniel opened her eyes.",
               },
             ].map((c) => (
               <div key={c.name} className="border border-zinc-800 bg-zinc-950/60 p-6 text-center flex flex-col">
@@ -534,16 +534,17 @@ export default function WrathPage() {
           {/* Milestone: current status */}
           <div className="border border-wotr-gold/30 bg-wotr-gold/5 p-8 max-w-2xl mx-auto">
             <p className="text-xs uppercase tracking-[0.4em] text-wotr-gold/50 font-cinzel mb-3">Current Status</p>
-            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">Inside the Midnight Fane</h3>
-            <p className="text-zinc-500 text-xs font-spectral italic mb-5">The impostor caged · The Queen&apos;s errand · An audience with no name</p>
+            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">The Laboratory Taken</h3>
+            <p className="text-zinc-500 text-xs font-spectral italic mb-5">Minagho dead · Yaniel freed · Radiance given</p>
             <p className="text-zinc-400 font-spectral text-sm leading-relaxed mb-6">
-              The Queen waits in a fold of ground a mile out, her paladins wearing the enemy&apos;s marks.
-              The four knights and the demon who led them here went in under the hill, past a statue that
-              hails the Locust Lord and a giant with a pick, and an incubus bowed and offered them an
-              audience with the mistress of the place. They followed him above a floor where crystals are
-              packed for the road like eggs, into a room where elixirs are brewed — and there, in the armor
-              of Iomedae, a woman turned to face them wearing the face of a paladin{" "}
-              <span className="text-zinc-300">dead for decades</span>.
+              The elixir room is theirs: its great bowl burst, its brewer dead, and beside him on the
+              floor{" "}
+              <span className="text-zinc-300">Minagho</span>{" "}
+              — with bodies lying everywhere a demon should have vanished. A few incubi got away into
+              the deeper halls, so the mistress who was expecting them knows now what they are. Yaniel is
+              at the Queen&apos;s camp a mile out, wrapped in a blanket, and the Queen sat down on the
+              ground beside her. The four knights and the demon who guided them are healed and on their
+              feet, and the rift is still somewhere ahead.
             </p>
             <div className="flex items-center justify-center gap-6 text-xs font-cinzel uppercase tracking-widest pt-4 border-t border-wotr-gold/20">
               <span className="text-zinc-600">Book <span className="text-wotr-gold">4</span> of 6</span>
