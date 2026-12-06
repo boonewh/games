@@ -118,10 +118,10 @@ export default function WrathPage() {
           <div className="flex items-center justify-between border-b border-zinc-800 pb-4 mb-10">
             <h2 className="font-cinzel text-2xl text-wotr-gold uppercase tracking-widest">The Vanguard</h2>
             {/* LEVEL + MYTHIC TIER — KEEP IN SYNC with the Campaign Arc Status milestone footer further down this page.
-                As of Session 29 all four PCs share one tier again (Level 12, Mythic 5), so it lives here.
+                As of Session 33 all four PCs share one tier (Level 13, Mythic 5), so it lives here.
                 Tiers are granted per character by personal quest: if they DIVERGE again, move the tier onto each
                 card below as `tier` (with a "Mythic Tier" line under the classes) and show a RANGE in the footer. */}
-            <span className="text-xs uppercase tracking-widest text-zinc-500">Level 12 Gestalt · Mythic 5</span>
+            <span className="text-xs uppercase tracking-widest text-zinc-500">Level 13 Gestalt · Mythic 5</span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -457,24 +457,23 @@ export default function WrathPage() {
 
           {/* Session Header */}
           <div className="mb-14">
-            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXII — The Sword Given Back</p>
-            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">No Longer Mine</h2>
+            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXIII — The Door Shut Behind Them</p>
+            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">The Line of Dwarves</h2>
             <div className="flex items-center justify-center gap-4 mb-8">
               <div className="h-px w-24 bg-gradient-to-r from-transparent to-wotr-gold/40"></div>
               <div className="w-1.5 h-1.5 bg-wotr-gold rotate-45 flex-shrink-0"></div>
               <div className="h-px w-24 bg-gradient-to-l from-transparent to-wotr-gold/40"></div>
             </div>
             <p className="text-zinc-400 font-spectral italic leading-relaxed max-w-2xl mx-auto text-base">
-              The woman in Iomedae&apos;s armor knew them, or near enough: the five a dead man had
-              complained about. She offered them Baphomet, called the goddess&apos;s visit a dream, and
-              boasted of dozens of heroes made to match them. Then she was half a serpent, and the fight
-              began. Partway through it the demon who once ran the fall of Kenabres from a desk walked into
-              the room herself, and this close to the rift no demon that fell went home to wait out its
-              hundred years. They died. Behind the laboratory, standing in a rune-carved cupboard like a
-              coat, was the real{" "}
-              <span className="text-zinc-300">Yaniel</span>{" "}
-              — dried to a husk, still bleeding. She woke. And the sword she carried in the Fourth Crusade
-              took its old shape in her hands, and she gave it away.
+              They cleared what was left of the Fane first: a barracks of filthy furs, a hall of
+              potion stores carried off for the crusade&apos;s healers, and a slide down into the dark
+              that nobody felt like taking. Behind a silenced door, a machine the size of a house was
+              grinding crystal to dust and mending itself as fast as Thane could take it apart, and
+              beyond it burned the rift. They stepped through into the Abyss, cleared the caves on the
+              other side, and came back for the Queen. Then Caleth read one copper plate in the Abyss
+              while the Queen&apos;s Riftwarden read its twin in the Fane, and something came at both of
+              them at once. The rift closed. It did not close gently, and it did not leave everyone on
+              the side they meant to be on.
             </p>
           </div>
 
@@ -485,12 +484,12 @@ export default function WrathPage() {
             <p className="text-zinc-600 text-xs font-spectral italic mb-4">Silver Dragon · Protector of Kenabres</p>
             <div className="h-px w-full bg-zinc-800 mb-4"></div>
             <p className="text-zinc-500 text-sm font-spectral italic leading-relaxed">
-              &ldquo;For most of a century she walked Kenabres as a plain woman in gray traveling
-              clothes, and the city did not know what it had. She bought bread. She stood in crowds. The
-              only people who ever learned the truth learned it in the half-second before she died for
-              them. There are men in this company who have started to flinch at the thought of a face
-              that is not what it looks like — and the first one of those any of them ever met was hers,
-              and she was better than she looked, not worse.&rdquo;
+              &ldquo;She could have flown. That is the part Kenabres still does not say aloud. When the
+              sky opened over the city she had wings and a century of strength, and nothing in the
+              world required her to stay between the wardstone and what came down on it. She stayed.
+              She held that place until there was nothing left of her to hold it with, and the people
+              behind her lived. The knights she left her scales to have learned what holding a place
+              like that costs.&rdquo;
             </p>
           </div>
 
@@ -500,26 +499,26 @@ export default function WrathPage() {
               {
                 name: "Caleth",
                 classes: "Paladin / Wizard",
-                role: "The One It Answered",
-                contribution: "He lied to the woman with a hero’s face in a dead man’s name, and when she called the goddess’s visit a dream he kept his own face perfectly still. In the fight he named Minagho before anyone else, turned the enemy’s cold to fire, and let a diving incubus fly onto his glaive. When the demon who guided them asked that the alchemist be spared, he said no, gently, and looked at her while he said it. Then a woman who had been a husk in a cupboard an hour before held Radiance, watched it remember her, and handed it back to him: it is yours.",
+                role: "The One Who Held It Shut",
+                contribution: "He warded his friends against his own fire before he set any. With a ring of light from Radiance he broke a silence and a machine that kept rebuilding itself, and he breathed the fumes of a boiling purple lake that no prayer could keep out. Then he read the copper plate on the Abyss side, in step with a frightened stranger across the rift, and when the man began to hurry he dragged him back, through a demon’s claws and lightning and a pull that took his feet. He never stopped reading. The rift closed on his hands.",
               },
               {
                 name: "Nageru",
                 classes: "Monk / Paladin",
-                role: "The One Who Held the Door",
-                contribution: "Five blows dropped the hill giant. Then he stood in the laboratory doorway with the demon at his shoulder and let the incubi break on him, shifting so the swords found him and not her. He tore one off Caleth’s glaive and threw it down, found his step would not come anywhere near the rift, and leapt onto a floating mass of tumors instead. When the others began to argue over the rescued paladin, he picked her up and was gone — and back from the Queen’s camp before they had finished.",
+                role: "The One Who Kept the Back Door",
+                contribution: "A giant stepped out of the rift, looked at a small bronze man standing alone among its dead kin, and went back the way it came. He killed a bebilith by himself and remarked that it was very fast. Through the whole ritual he held the passage behind them against things nobody else saw, and let two vrocks fly over his head rather than turn round and let the rest through. Afterward he knelt in the dark and held Caleth still: breathe, my friend.",
               },
               {
                 name: "Thane",
                 classes: "Inquisitor / Rogue",
-                role: "The One Who Knew Her Face",
-                contribution: "He cast the Welcomer’s blessing, vanished, and opened the throat of the thing wearing a hero’s face. Then, bleeding, at the second try, he got behind Minagho and put a knife in her back — and so near the rift she did not go home to wait out a century; she died on the floor. He complained bitterly about the portable hole he found in a chest, having just paid good money for one. And it was Thane who opened a cupboard, saw a husk standing in it like a coat, and knew her by the bones of her face.",
+                role: "The One Who Stood in Front",
+                contribution: "He killed a giant nobody heard fall, scraped the runes off a false door with a little blade, and took it personally when a machine refused to stay broken. When a boar-headed demon split itself across the rift to reach both casters, he planted himself square in front of it and blinked in and out of its jaws until it fell. Then he vanished and killed a vrock from behind. In the dark afterward, outlined in purple dust, he dug out the survivors. Welcome to the Abyss.",
               },
               {
                 name: "Korroc",
                 classes: "Paladin / Oracle",
-                role: "The One Who Woke Her",
-                contribution: "He reached for his axe and found it folded away in his cousin’s belt. He looked at the woman in Iomedae’s armor and said she was no demon, and he was right: she was something else. He took acid in the face, frost in the beard and half of everyone’s wounds through the bond, pinned the serpent-woman where she stood, and put the alchemist down with the flat of his hammer. And over a body that bled but did not live, he prayed a curse off her like a fist opening, and Yaniel opened her eyes.",
+                role: "The One the Stone Answered",
+                contribution: "He stood in a doorway as bait, and for once had giants to spend the old dwarven lessons on, and enjoyed every minute of it. In the Abyss the stone was dead under his feet, and he found something further down to stand on anyway. When a demon’s colors took his mind, his shield kept coming up without him. When the rift dragged Caleth toward it, he dropped his axe, slung his shield across the boy’s belly and held, and the stone said no. Then he set two crushed arms by hand in the dark.",
               },
             ].map((c) => (
               <div key={c.name} className="border border-zinc-800 bg-zinc-950/60 p-6 text-center flex flex-col">
@@ -534,25 +533,26 @@ export default function WrathPage() {
           {/* Milestone: current status */}
           <div className="border border-wotr-gold/30 bg-wotr-gold/5 p-8 max-w-2xl mx-auto">
             <p className="text-xs uppercase tracking-[0.4em] text-wotr-gold/50 font-cinzel mb-3">Current Status</p>
-            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">The Laboratory Taken</h3>
-            <p className="text-zinc-500 text-xs font-spectral italic mb-5">Minagho dead · Yaniel freed · Radiance given</p>
+            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">Stranded in the Abyss</h3>
+            <p className="text-zinc-500 text-xs font-spectral italic mb-5">The rift closed · Caleth&apos;s hands crushed · Aravashnial on the wrong side</p>
             <p className="text-zinc-400 font-spectral text-sm leading-relaxed mb-6">
-              The elixir room is theirs: its great bowl burst, its brewer dead, and beside him on the
-              floor{" "}
-              <span className="text-zinc-300">Minagho</span>{" "}
-              — with bodies lying everywhere a demon should have vanished. A few incubi got away into
-              the deeper halls, so the mistress who was expecting them knows now what they are. Yaniel is
-              at the Queen&apos;s camp a mile out, wrapped in a blanket, and the Queen sat down on the
-              ground beside her. The four knights and the demon who guided them are healed and on their
-              feet, and the rift is still somewhere ahead.
+              The rift at the Midnight Fane is gone, and plain stone stands where it burned, with the
+              four knights on the far side of it. When it closed it took Caleth&apos;s hands into the
+              rock and gave them back crushed; Korroc set the bones by hand in the dark, because no
+              prayer will set a bone. It also pulled through whoever stood nearest on the other side: a
+              young paladin who lived, one who did not, part of a third, and{" "}
+              <span className="text-zinc-300">Aravashnial</span>{" "}
+              — dug out alive from under a slab of the machine. Arueshalae stayed behind with the
+              Queen. Yaniel is in Drezen. One passage climbs from the cave toward the surface of the
+              Midnight Isles.
             </p>
             <div className="flex items-center justify-center gap-6 text-xs font-cinzel uppercase tracking-widest pt-4 border-t border-wotr-gold/20">
               <span className="text-zinc-600">Book <span className="text-wotr-gold">4</span> of 6</span>
               <span className="text-zinc-800">|</span>
-              {/* Single party tier (Session 29: all four Mythic 5) — matches the Vanguard header. Keep in sync; show a range if tiers diverge. */}
+              {/* Single party tier (Session 29 on: all four Mythic 5; Level 13 from Session 33) — matches the Vanguard header. Keep in sync; show a range if tiers diverge. */}
               <span className="text-zinc-600">Mythic Tier <span className="text-wotr-gold">5</span></span>
               <span className="text-zinc-800">|</span>
-              <span className="text-zinc-600">Level <span className="text-wotr-gold">12</span></span>
+              <span className="text-zinc-600">Level <span className="text-wotr-gold">13</span></span>
             </div>
           </div>
 
