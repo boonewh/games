@@ -203,7 +203,7 @@ export default function WrathPage() {
                 <div className="w-4 h-4 bg-wardstone-blue rounded-full border-2 border-white relative z-10"></div>
                 <div className="absolute left-6 top-1/2 -translate-y-1/2 bg-black/90 border border-wardstone-blue p-2 w-48 opacity-0 group-hover/pin:opacity-100 transition-opacity z-20 pointer-events-none">
                   <h4 className="font-cinzel text-wardstone-blue text-base">Citadel Drezen</h4>
-                  <p className="text-sm text-zinc-400 italic">Held. The thing that wore the wizard&apos;s face for two months is in the strongest cell under the citadel, gray and featureless, and nobody is allowed to talk to it. The Queen came, and left again within the week — west, with the knights.</p>
+                  <p className="text-sm text-zinc-400 italic">Held. The impostor sits in the strongest cell under the citadel. The knights went west with the Queen to the Midnight Fane, and the first to come back was one of her wizards, alone, bringing Yaniel to the infirmary.</p>
                 </div>
               </div>
 
@@ -274,14 +274,14 @@ export default function WrathPage() {
             <div>
               <h4 className="font-cinzel text-wotr-gold text-base tracking-widest mb-2 border-b border-wotr-gold/20 pb-1">Citadel Drezen</h4>
               <p className="text-base text-zinc-400 leading-relaxed">
-                The impostor is caught. It never left. A scrying found it walking the lower town in the face of one of the knights, leading the wizard and the demon out of the gate toward a bounty. It is a mercenary, it says, and very good at what it does. Then the Queen rode in with a few dozen paladins and two copper plates, and rode out again two hundred and forty miles west.
+                The knights are two hundred and forty miles west, at a buried temple called the Midnight Fane, where the Queen meant to close a door into the Abyss. They went in wearing the enemy&apos;s marks. The first thing to come back was one of the Queen&apos;s wizards, folding into the courtyard with Yaniel: the paladin who carried Radiance in the Fourth Crusade, believed dead at these gates, alive. She is in the infirmary. Of the knights themselves, Drezen has had no word.
               </p>
             </div>
 
             <div className="p-4 bg-red-950/10 border border-red-900/30">
               <h4 className="font-cinzel text-red-500 text-sm tracking-[0.2em] mb-2 uppercase">Commander&apos;s Note</h4>
               <p className="text-base text-red-200/60 leading-tight">
-                &quot;The monk carried it up the hill on his own shoulder, wearing his own face, and set it down on my floor. I have commanded soldiers a long time and I have never before had to ask which of two men in front of me was the real one. Then the Queen took all four of them west, the wizard and the demon besides, and left me a fortress and a thing in a cell that smiles when you ask it how it fooled us.&quot;
+                &quot;A wizard I can&apos;t tell from his brother stepped into my courtyard with a woman wrapped in a blanket and told me her name. I am wearing her armor. I have not decided what I say to her when she wakes, and I have not taken it off. The Queen&apos;s wizard says the knights were inside the Fane and going deeper, and that is all he knows. So I wait, and I keep their fortress, and I keep her.&quot;
               </p>
             </div>
           </div>
