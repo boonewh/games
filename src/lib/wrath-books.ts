@@ -47,7 +47,7 @@ export const adventureBooks: AdventureBook[] = [
     title: 'The Midnight Isles',
     description: 'The heroes must venture into the Abyss itself, traveling to the Midnight Isles—the realm of Nocticula, demon lord of darkness and lust—to secure a powerful weapon against the demonic hordes.',
     bookNumber: 4,
-    coverImage: '/images/wrath/wrath-hero.jpg',
+    coverImage: '/images/wrath/portal-close.jpg',
     status: 'current',
     theme: 'from-indigo-950 to-stone-900'
   },
