@@ -1,4 +1,4 @@
-// PDF → structured character data via Claude Sonnet 4.5 with native PDF support.
+// PDF → structured character data via Claude's native PDF support.
 //
 // POST a PDF as multipart/form-data (field name "pdf"), get back
 //   { extracted: ExtractedCharacter }
@@ -234,8 +234,10 @@ export async function POST(req: NextRequest) {
   let response
   try {
     response = await client.messages.create({
-      model: 'claude-sonnet-4-5',
-      max_tokens: 8192,
+      model: 'claude-sonnet-5-5',
+      // The budget covers both adaptive thinking and the extracted JSON.
+      max_tokens: 12000,
+      output_config: { effort: 'medium' },
       system: [
         {
           type: 'text',
@@ -270,6 +272,14 @@ export async function POST(req: NextRequest) {
       { error: `Anthropic API error: ${e instanceof Error ? e.message : String(e)}` },
       { status: 502 }
     )
+  }
+
+  if (response.stop_reason === 'max_tokens') {
+    return NextResponse.json({ error: 'The PDF extraction exceeded the response limit' }, { status: 502 })
+  }
+
+  if (response.stop_reason !== 'end_turn') {
+    return NextResponse.json({ error: 'Claude could not complete the PDF extraction' }, { status: 502 })
   }
 
   const textBlock = response.content.find((b) => b.type === 'text')
