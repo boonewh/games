@@ -457,23 +457,22 @@ export default function WrathPage() {
 
           {/* Session Header */}
           <div className="mb-14">
-            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXIII — The Door Shut Behind Them</p>
-            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">The Line of Dwarves</h2>
+            <p className="text-xs uppercase tracking-[0.4em] text-abyssal-red font-cinzel mb-3">Session XXXIV — The City That Is Not at War</p>
+            <h2 className="font-cinzel text-3xl md:text-4xl text-wotr-gold tracking-tight mb-5">Gold Is Gold</h2>
             <div className="flex items-center justify-center gap-4 mb-8">
               <div className="h-px w-24 bg-gradient-to-r from-transparent to-wotr-gold/40"></div>
               <div className="w-1.5 h-1.5 bg-wotr-gold rotate-45 flex-shrink-0"></div>
               <div className="h-px w-24 bg-gradient-to-l from-transparent to-wotr-gold/40"></div>
             </div>
             <p className="text-zinc-400 font-spectral italic leading-relaxed max-w-2xl mx-auto text-base">
-              They cleared what was left of the Fane first: a barracks of filthy furs, a hall of
-              potion stores carried off for the crusade&apos;s healers, and a slide down into the dark
-              that nobody felt like taking. Behind a silenced door, a machine the size of a house was
-              grinding crystal to dust and mending itself as fast as Thane could take it apart, and
-              beyond it burned the rift. They stepped through into the Abyss, cleared the caves on the
-              other side, and came back for the Queen. Then Caleth read one copper plate in the Abyss
-              while the Queen&apos;s Riftwarden read its twin in the Fane, and something came at both of
-              them at once. The rift closed. It did not close gently, and it did not leave everyone on
-              the side they meant to be on.
+              There was a way home, folded in a scroll in Caleth&apos;s bag, and he made sure everyone
+              knew it was there before they chose not to use it. They climbed instead, out of the
+              caves and into a jungle under a moon five times too large, where footprints would not
+              hold still and the trail grew shut behind them. A ruined shrine to the demon lord they
+              had come to find answered a blanket, a kiss, a little blood and a prayer, and opened
+              onto her city: towers and bridges and lantern-lit markets, and demons going about their
+              business as if no war had ever been. Nobody there was afraid of them. Gold, it turned
+              out, was gold.
             </p>
           </div>
 
@@ -484,12 +483,11 @@ export default function WrathPage() {
             <p className="text-zinc-600 text-xs font-spectral italic mb-4">Silver Dragon · Protector of Kenabres</p>
             <div className="h-px w-full bg-zinc-800 mb-4"></div>
             <p className="text-zinc-500 text-sm font-spectral italic leading-relaxed">
-              &ldquo;She could have flown. That is the part Kenabres still does not say aloud. When the
-              sky opened over the city she had wings and a century of strength, and nothing in the
-              world required her to stay between the wardstone and what came down on it. She stayed.
-              She held that place until there was nothing left of her to hold it with, and the people
-              behind her lived. The knights she left her scales to have learned what holding a place
-              like that costs.&rdquo;
+              &ldquo;For years she walked the markets of Kenabres in a borrowed shape, bought bread,
+              paid what she was asked, and let the city believe she was nobody in particular. She
+              knew every street she would one day die over. She was never once a stranger there,
+              though not one soul in it knew what she was. Her knights are strangers now, in a city
+              that has never heard her name.&rdquo;
             </p>
           </div>
 
@@ -499,26 +497,26 @@ export default function WrathPage() {
               {
                 name: "Caleth",
                 classes: "Paladin / Wizard",
-                role: "The One Who Held It Shut",
-                contribution: "He warded his friends against his own fire before he set any. With a ring of light from Radiance he broke a silence and a machine that kept rebuilding itself, and he breathed the fumes of a boiling purple lake that no prayer could keep out. Then he read the copper plate on the Abyss side, in step with a frightened stranger across the rift, and when the man began to hurry he dragged him back, through a demon’s claws and lightning and a pull that took his feet. He never stopped reading. The rift closed on his hands.",
+                role: "The One Who Chose the Road",
+                contribution: "With his arms in splints he had three words of magic left, and he kept one on his tongue the whole way. He told the others there was a way home and that they still had a mission, and they went up. He read a shrine’s four riddles in old Abyssal, walked first into a demon city and found it beautiful, and ordered dinner from a succubus. At a merchant’s counter he laid down his ruined arms and explained: bricks, a great many bricks. By nightfall he had his hands back, and made a light.",
               },
               {
                 name: "Nageru",
                 classes: "Monk / Paladin",
-                role: "The One Who Kept the Back Door",
-                contribution: "A giant stepped out of the rift, looked at a small bronze man standing alone among its dead kin, and went back the way it came. He killed a bebilith by himself and remarked that it was very fast. Through the whole ritual he held the passage behind them against things nobody else saw, and let two vrocks fly over his head rather than turn round and let the rest through. Afterward he knelt in the dark and held Caleth still: breathe, my friend.",
+                role: "The One Who Read It",
+                contribution: "The jungle went quiet wherever he walked, as if it were listening. He took a demon’s horns in the back and answered with seven blows, then kissed a stone statue on the cheek, very correctly, and asked everyone to say nothing. He asked a succubus the way to her lady and was told to get in line. He stood in a pickpocket’s road and pulled two punches. Then he read the scroll none of the others could, and Caleth’s bones came straight.",
               },
               {
                 name: "Thane",
                 classes: "Inquisitor / Rogue",
-                role: "The One Who Stood in Front",
-                contribution: "He killed a giant nobody heard fall, scraped the runes off a false door with a little blade, and took it personally when a machine refused to stay broken. When a boar-headed demon split itself across the rift to reach both casters, he planted himself square in front of it and blinked in and out of its jaws until it fell. Then he vanished and killed a vrock from behind. In the dark afterward, outlined in purple dust, he dug out the survivors. Welcome to the Abyss.",
+                role: "Everybody’s Pockets",
+                contribution: "On the island his own cousin’s footprints moved when he wasn’t looking at them, and he led the way anyway. He knifed a demon four times, bled on a statue, and shoved a frightened young paladin through a portal ahead of him. In the city he sheathed the boy’s sword for him, took back his stolen purse in the street, and found one honest man in a demon’s tavern. Then he counted out a fortune for Caleth and finally said what he thought of carrying two holes.",
               },
               {
                 name: "Korroc",
                 classes: "Paladin / Oracle",
-                role: "The One the Stone Answered",
-                contribution: "He stood in a doorway as bait, and for once had giants to spend the old dwarven lessons on, and enjoyed every minute of it. In the Abyss the stone was dead under his feet, and he found something further down to stand on anyway. When a demon’s colors took his mind, his shield kept coming up without him. When the rift dragged Caleth toward it, he dropped his axe, slung his shield across the boy’s belly and held, and the stone said no. Then he set two crushed arms by hand in the dark.",
+                role: "The One Who Carries Half",
+                contribution: "He put his hand on two more chests in the dark and took on half of whatever would happen to them. The axe talked in his head from the cave to the city, and only the jungle vines ever pleased it. He found no heart to the Abyss that he could break, only the whole of it under his feet. He turned away a succubus with four words, chose the right scroll off a demon’s counter and could not read it, and signed his own name in the inn’s register.",
               },
             ].map((c) => (
               <div key={c.name} className="border border-zinc-800 bg-zinc-950/60 p-6 text-center flex flex-col">
@@ -533,23 +531,24 @@ export default function WrathPage() {
           {/* Milestone: current status */}
           <div className="border border-wotr-gold/30 bg-wotr-gold/5 p-8 max-w-2xl mx-auto">
             <p className="text-xs uppercase tracking-[0.4em] text-wotr-gold/50 font-cinzel mb-3">Current Status</p>
-            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">Stranded in the Abyss</h3>
-            <p className="text-zinc-500 text-xs font-spectral italic mb-5">The rift closed · Caleth&apos;s hands crushed · Aravashnial on the wrong side</p>
+            <h3 className="font-cinzel text-xl text-wotr-gold mb-1">In the City of Nocticula</h3>
+            <p className="text-zinc-500 text-xs font-spectral italic mb-5">Alushinyrra · Caleth&apos;s hands mended · A way home, unused</p>
             <p className="text-zinc-400 font-spectral text-sm leading-relaxed mb-6">
-              The rift at the Midnight Fane is gone, and plain stone stands where it burned, with the
-              four knights on the far side of it. When it closed it took Caleth&apos;s hands into the
-              rock and gave them back crushed; Korroc set the bones by hand in the dark, because no
-              prayer will set a bone. It also pulled through whoever stood nearest on the other side: a
-              young paladin who lived, one who did not, part of a third, and{" "}
-              <span className="text-zinc-300">Aravashnial</span>{" "}
-              — dug out alive from under a slab of the machine. Arueshalae stayed behind with the
-              Queen. Yaniel is in Drezen. One passage climbs from the cave toward the surface of the
-              Midnight Isles.
+              The four knights, Aravashnial and one young paladin have rooms on the third floor of an
+              inn in{" "}
+              <span className="text-zinc-300">Alushinyrra</span>{" "}
+              that costs nearly twice what Kenabres would ask, for no reason anyone can find. The
+              road to Nocticula runs through a woman named{" "}
+              <span className="text-zinc-300">Vellexia</span>{" "}
+              at a house called the Rapture of Rupture, up in the high city, and they have been told
+              to get in line. A succubus in the street has already marked them as newcomers. Thane has
+              taken the elf out to see the city. The others stayed behind, and the young paladin had
+              something to tell them about the Riftwardens.
             </p>
             <div className="flex items-center justify-center gap-6 text-xs font-cinzel uppercase tracking-widest pt-4 border-t border-wotr-gold/20">
               <span className="text-zinc-600">Book <span className="text-wotr-gold">4</span> of 6</span>
               <span className="text-zinc-800">|</span>
-              {/* Single party tier (Session 29 on: all four Mythic 5; Level 13 from Session 33) — matches the Vanguard header. Keep in sync; show a range if tiers diverge. */}
+              {/* Single party tier (Session 29 on: all four Mythic 5; Level 13 from Session 33; unchanged Session 34) — matches the Vanguard header. Keep in sync; show a range if tiers diverge. */}
               <span className="text-zinc-600">Mythic Tier <span className="text-wotr-gold">5</span></span>
               <span className="text-zinc-800">|</span>
               <span className="text-zinc-600">Level <span className="text-wotr-gold">13</span></span>
